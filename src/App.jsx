@@ -2,6 +2,9 @@ import { createBrowserRouter, Outlet, RouterProvider } from "react-router-dom"
 import Navbar from "./components/Navbar"
 import Login from "./components/Auth/Login"
 import Home from "./pages/Main/Home"
+import Profile from "./pages/Main/Profile"
+import Users from "./pages/Lists/Users"
+import User from "./pages/Lists/User"
 
 
 function App() {
@@ -36,6 +39,18 @@ function App() {
           path: '/',
           element: <Home />
         },
+        {
+          path: '/profile',
+          element: <Profile />
+        },
+        {
+          path: '/users',
+          element: <Users />
+        },
+        {
+          path: '/users/:userid',
+          element: <User />
+        }
       ]
     },
     {
